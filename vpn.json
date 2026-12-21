@@ -1,0 +1,8 @@
+{
+  "name": "Japan 1",
+  "ovpnUrl": "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp1.ovpn",
+  "username": "vpn",
+  "password": "vpn",
+  "legacyAlgorithms": true,
+  "compressionMode": "no"
+}

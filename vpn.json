@@ -1,0 +1,46 @@
+{
+  "name": "Japan",
+  "ovpnUrl": "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp1.ovpn",
+  "username": "vpn",
+  "password": "vpn",
+  "legacyAlgorithms": true,
+  "compressionMode": "no",
+  "servers": [
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp1.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp2.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp3.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp4.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp5.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp6.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp7.ovpn"
+  ],
+  "ipServers": [
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp1-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp2-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp3-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp4-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp5-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp6-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/jp7-ip.ovpn"
+  ],
+  "krServers": [
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr1.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr2.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr3.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr4.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr1-udp.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr2-udp.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr3-udp.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr4-udp.ovpn"
+  ],
+  "krIpServers": [
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr1-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr2-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr3-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr4-ip.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr1-ip-udp.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr2-ip-udp.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr3-ip-udp.ovpn",
+    "https://raw.githubusercontent.com/vbiklu570-hash/vpn-config/main/kr4-ip-udp.ovpn"
+  ]
+}
